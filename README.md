@@ -1,13 +1,12 @@
 # pi-srezai
 
 A [Pi](https://github.com/earendil-works/pi) extension that gives the agent live
-web search and clean page reading through [srezAI](https://srezai.ru). It is the
-Pi counterpart of [`opencode-srezai`](https://www.npmjs.com/package/opencode-srezai),
+web search and clean page reading through [srezAI](https://srezai.ru), with
+strong Russian-language coverage, Markdown page reads (including PDF and Office
+documents) and ranked, citeable search results. It is the Pi counterpart of
+[`opencode-srezai`](https://www.npmjs.com/package/opencode-srezai),
 [`dsh-srezai`](https://www.npmjs.com/package/dsh-srezai) and the
 [Claude Code plugin](https://github.com/srezai-team/claude-code-srezai).
-
-Strong Russian-language coverage, Markdown page reads (including PDF and Office
-documents), and ranked, citeable search results.
 
 ## Install
 

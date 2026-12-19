@@ -1,11 +1,11 @@
 {
   "name": "pi-srezai",
-  "version": "0.1.0",
-  "description": "srezAI web search and page reading tools for the Pi coding agent",
+  "version": "0.1.1",
+  "description": "srezAI web search and page reading extension for the Pi coding agent: Russian-web coverage, Markdown, PDF and Office.",
   "type": "module",
   "license": "MIT",
   "author": "srezai",
-  "homepage": "https://srezai.ru",
+  "homepage": "https://srezai.ru/integrations",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/srezai-team/pi-srezai.git"
@@ -20,7 +20,10 @@
     "web-search",
     "web-fetch",
     "russian-web",
-    "ai"
+    "markdown",
+    "pdf",
+    "office",
+    "ai-agents"
   ],
   "files": [
     "index.ts",
