@@ -1,0 +1,61 @@
+{
+  "name": "pi-srezai",
+  "version": "0.1.0",
+  "description": "srezAI web search and page reading tools for the Pi coding agent",
+  "type": "module",
+  "license": "MIT",
+  "author": "srezai",
+  "homepage": "https://srezai.ru",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/srezai-team/pi-srezai.git"
+  },
+  "bugs": {
+    "url": "https://github.com/srezai-team/pi-srezai/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "srezai",
+    "web-search",
+    "web-fetch",
+    "russian-web",
+    "ai"
+  ],
+  "files": [
+    "index.ts",
+    "index.js",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check src/api.js && node --check src/config.js && node --check src/format.js && node --check src/index.js && node --check src/setup.js",
+    "test": "node --test --test-concurrency=1 test/*.test.js",
+    "pack:check": "npm pack --dry-run",
+    "prepack": "npm run check && npm test"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "1.10.0",
+    "@earendil-works/pi-coding-agent": "1.10.0",
+    "@earendil-works/pi-tui": "1.10.0",
+    "typebox": "1.3.27"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
